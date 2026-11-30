@@ -796,3 +796,13 @@ Table tab:SQCD_index (N=2, F=4, r=1/5).
     local windows, so the right treatment of the vertical is not simply "exact".
     Status: no single culprit; together with LOG 66 (abelian pair itself 30-96% off at eps 0.3-0.4) eps = 0.3 looks too
     coarse to pin the 2d mirror at the S^2 level beyond the qualitative facts already found.
+68. Option 1 (Anant: push to eps <= 0.2), groundwork.
+    (a) Interpolation route DEAD (smooth_test*.py, interp_test.py): along flux lines the sectors have an envelope smooth
+        in u (beat spacing ~1.2-1.8 in u at eps = 0.3, 0.2, 0.15) but also lattice-scale structure that no single carrier
+        removes (FI demodulation + best extra carrier: cubic interpolation from stride 2 still 14-99% off). So sectors
+        cannot be sampled coarsely; every sector must be computed.
+    (b) Brute force on GPU instead: fs_jax.py = batched JAX version of the Fourier-convolution engine (exact, bare ladder,
+        branch, Bessel-switch in one pass). Gate: |JAX - CPU| / max|CPU| = 1.6e-15 (exact), 2.4e-15, 1.8e-15, 3.6e-14
+        (eps = 0.3, 24 random sectors). gpu_partition.py: totals + END pieces (tanh weights on nu_B, nu_-T) + coverage vs
+        electric T. Job: gate, then reproduce the CPU eps = 0.4 lattice totals (validation), then eps = 0.2 with box
+        L,R,B in [-80,16], T in [-96,24] (~1.1e8 sectors; prints ETA after each m_T slab).
