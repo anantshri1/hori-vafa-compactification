@@ -3,7 +3,7 @@
 \geometry{margin=2.2cm}
 \newcommand{\Chir}{\mathrm{Chir}}
 \begin{document}
-\begin{center}{\large\bf TL;DR: $U(2)_{(0,-2)}[4,0]$ on a small circle} \\[2pt] {\small branch \texttt{nonabelian-u2}, LOG 1--32, 18 Nov 2026}\end{center}
+\begin{center}{\large\bf TL;DR: $U(2)_{(0,-2)}[4,0]$ on a small circle} \\[2pt] {\small branch \texttt{nonabelian-u2}, LOG 1--69, 7 Dec 2026}\end{center}
 
 \paragraph{Start (3d, exact).}
 Electric theory $U(2)$ with $K=-J$ and four fundamentals $(R=1-r)$; planar abelian mirror with nodes $L,T,B,R$, chirals
@@ -28,17 +28,26 @@ Z_{Gr(2,4)}=\frac12\sum_{m\in\mathbb Z^2}\int\!\frac{d^2\sigma}{(2\pi)^2}\,
 \mathcal W=X+\frac{Y}{X}+\frac{Z}{X}+\frac{W}{Y}+\frac{W}{Z}+\frac{q}{W}
 \;+\;\mu_{BT}\,(\log X+\log W)+\mu_L\log Y+\mu_R\log Z ,
 \end{equation}
-i.e.\ the BCFKvS/Givental ladder of $Gr(2,4)$. The twisted masses enter as column FIs ($\mu_B=\mu_T$ forced by the column structure), and the expected $S^2$ form is
+i.e.\ the BCFKvS/Givental ladder of $Gr(2,4)$. The twisted masses enter as column FIs ($\mu_B=\mu_T$ forced by the column structure). From the reduction map: $\rho\equiv c_{LB}c_{TL}/(c_{RB}c_{TR})=1$ exactly and $\ln q=-\tfrac{\epsilon n}{2}-4\ln\epsilon-i\theta_\eta=\kappa_{\rm el}/2$. Pointwise, a chiral in the Bessel regime gives
+\begin{equation}
+\frac{(x^{2-R+\nu}/\zeta;q)}{(\zeta x^{R+\nu};q)}\to\exp\frac{x^R w^Q-x^{2-R}\bar w^Q}{1-q}\quad(\nu>0),\qquad
+\exp\frac{x^R\bar w^{-Q}-x^{2-R}w^{-Q}}{1-q}\quad(\nu<0),
+\end{equation}
+so $W$ is piecewise (one monomial or its inverse), and the naive $S^2$ form would be
 \begin{equation}
 Z_{B}\;\stackrel{?}{=}\;\int\prod_{v\in\{X,Y,Z,W\}}\frac{d^2\log v}{(2\pi)^2}\;e^{\mathcal W-\overline{\mathcal W}} .
 \end{equation}
+\textbf{This naive form is not the $S^2$-level answer} (LOG 57--69, below).
 
 \paragraph{What is verified vs not.}
 \begin{itemize}\itemsep0pt
-\item[\checkmark] (\ref{3d}) exactly; End A sector by sector at $O(\epsilon)$; the electric Bethe count is $6$ in the Higgs chamber.
-\item[\checkmark] Vacuum by vacuum (3 random mass points, $10^{-13}$): the 6 critical points of $\mathcal W$ have $q\,\partial_q\mathcal W=-(r_i+r_j)$, where $r$ are the roots of $\prod_j(\sigma-M_j)=q$, $M_j$ (twisted masses, not fluxes) are cumulative column FIs in the order $(L,\,B{=}T,\,R)$. These are exactly the $Gr(2,4)$ equivariant QC vacua.
-\item[\checkmark] Counts: ladder with $\mu=0$: 4 (EHX); with generic $\mu$: 6; with the vertical term added: 10 (so it must drop).
-\item[$\times$] Not yet done: the coefficients and $q$ from the reduction map; End B derived numerically from exact 3d sectors; the $S^2$ integral identity $Z_A=Z_B$ itself; the elliptic genus.
+\item[\checkmark] (\ref{3d}) exactly, including the flux map $I_{\rm el}(n)=\big(x^{3(1-r)}w(y_1y_2)^2\big)^{n/2}I_{\rm mir}(-n)$, $n=2,4,6$; End A sector by sector at $O(\epsilon)$.
+\item[\checkmark] Vacuum by vacuum ($10^{-13}$): the 6 critical points of $\mathcal W$ are the $Gr(2,4)$ equivariant QC vacua (pairs of roots of $\prod_j(\sigma-M_j)=q$, $M_j$ cumulative column FIs in the order $L,\,B{=}T,\,R$).
+\item[\checkmark] R-mixing cancels exactly; this needs the vertical $R=2-2r$ and the monopole R-mixing $x^{\pm r/2}$ on $T,B$.
+\item[\checkmark] 3d Bethe counts with the superpotential constraints imposed: mirror $6$ = electric $6$.
+\item[\checkmark] Elliptic genus: the ladder's toric GLSM is a small resolution of the conifold toric degeneration of $Gr(2,4)$ (index 8, Hodge $1,2,2,2,1$), with $\rho=1$ the flop wall. $\mathrm{EG}_{\rm res}-\mathrm{EG}_{Gr}=D_{\rm loc}\{12\}+D_{\rm loc}\{34\}$ exactly; at FI $=0$ the two local vacua run to infinity. The naive endpoint genus overcounts by these two states; the 3d genus-1 index (6) does not.
+\item[$\times$] \textbf{$S^2$ level, negative:} on the exact mirror flux lattice the ladder region carries only 2--7\% of the index; $\sim90\%$ sits where the end chirals $B$ and/or $-T$ are on their inverse branch ($K_{\rm eff}=1$ on $B$ or $T$). The bare ladder misses 89\% of the total. Keeping inverse-branch chirals exact gives 1.5\% ($\epsilon=0.4$) and 20\% ($\epsilon=0.3$); the abelian benchmark is itself not asymptotic there, and a partial $\epsilon=0.2$ run is inconclusive.
+\item[?] Open: the 2d theory with $Z_{S^2}=Z_{Gr(2,4)}$ that the mirror flows to. Candidates: the ladder with level-1/K-theoretic end sectors; a sum of 2d sectors from different regions of the 3d Coulomb branch; the Marsh--Rietsch LG (the ladder being one cluster chart). Next step: $\epsilon$-free tests of the candidates directly in 2d against $Z_{Gr(2,4)}$.
 \end{itemize}
 At fixed $n\epsilon$ (an intermediate ``3d on a circle'' regime) the flux support is the stationary-phase region of $\sum_i\pm\mathrm{Li}_2(w^{Q_i})+\tfrac12K\log w\log w+\dots$; it matches the GPU scans with no free parameters, but it is not the 2d limit.
 \end{document}

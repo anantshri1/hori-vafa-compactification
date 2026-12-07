@@ -806,3 +806,25 @@ Table tab:SQCD_index (N=2, F=4, r=1/5).
         (eps = 0.3, 24 random sectors). gpu_partition.py: totals + END pieces (tanh weights on nu_B, nu_-T) + coverage vs
         electric T. Job: gate, then reproduce the CPU eps = 0.4 lattice totals (validation), then eps = 0.2 with box
         L,R,B in [-80,16], T in [-96,24] (~1.1e8 sectors; prints ETA after each m_T slab).
+69. GPU partition (hfjob_gpu_partition.log; a10g-small; HF credits ran out mid-run).
+    (a) Gates: JAX vs CPU engine 4.9e-15 / 7.2e-15 / 5.7e-15 / 3.6e-14. VALIDATION PASSED: the eps = 0.4 GPU run
+        reproduces the CPU lattice totals to every printed digit (exact -0.87614514+2.59807327i, branch
+        -0.84393122+2.57132311i, Bessel -0.94778150+2.75778861i). fs_jax.py / gpu_partition.py are trustworthy.
+        New detail at eps = 0.4, |ex - model|/|lattice exact| by end piece (branch | Bessel):
+           B+T+ (weight 0.07) 0.002 | 0.004;  B-T+ (0.28) 0.028 | 0.045;  B+T- (0.28) 0.027 | 0.048;  B-T- (0.49) 0.024 | 0.006
+        Branch's 1.5% total is partly cancellation between pieces; Bessel is better only in B-T-.
+    (b) eps = 0.2 (n = 64, box L,R,B in [-80,16], T in [-96,24], 1.1e8 sectors): ~2450 sectors/s, ETA 12.5 h vs 3 h cap;
+        stopped at m_T = -82 (14/121 slabs, running exact = 0.8% of |T|). Branch = Bessel to 3 digits there.
+        Per-slab |ex - branch|/|ex| at the SAME scaled position s = m_T/n (box scales with n):
+           s       -1.50  -1.45  -1.40  -1.35  -1.30  -1.27
+           eps 0.4  0.19   0.20   0.37   0.55   0.76   1.2
+           eps 0.2  0.05   0.10   0.26   0.46   0.78   1.0
+        Far tail improves with eps (x4 at the edge); by s ~ -1.3 no improvement, both models O(1) off, identically
+        (so the error is in a piece both models share: diagonals/vertical in the deep T-flipped tail). Weight there is tiny;
+        says nothing yet about the B-T- bulk. NOT DECISIVE.
+    (c) CPU cost (this container, 2 cores): 125 sectors/s at eps = 0.2 (Kc 12), 141 (Kc 8): Kc is not the bottleneck.
+        Full eps = 0.2 box ~245 h here; Anant's M2 (8 cores) est. 30-60 h; B-T- pruning est. 3-5x less.
+    (d) Assessment: even a complete eps = 0.2 run sits where the abelian benchmark (LOG 66) still has 8-18% O(eps) error,
+        and eps = 0.1 is ~70x the cost. Brute-force finite-eps lattice numerics cannot settle the S^2-level mirror.
+        Change of method for the next round: test candidate 2d mirrors DIRECTLY in 2d (eps-free), against Z_S2[Gr(2,4)]
+        (End A), as was done for the abelian pair (README claim 15). See STATUS.md.

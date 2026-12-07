@@ -1,4 +1,15 @@
-# Reproducibility package: 3d → 2d reductions (26–27 Oct 2026)
+# 3d → 2d reductions of 3d N=2 dualities (small-circle limits of the index)
+
+Two parts:
+- **Abelian package** (this folder, 26–27 Oct 2026): U(1) CS pair, T[SU(2)], CP¹; table below.
+- **Non-abelian example** (`nonabelian/`, branch `nonabelian-u2`, 15 Nov – 7 Dec 2026): U(2)_{(0,-2)} with [4,0] ↔ planar abelian mirror.
+  Start with `nonabelian/STATUS.md` (one-page state + plan), then `nonabelian/tldr_u2_4.tex` (results as integral identities),
+  then `nonabelian/LOG.md` (items 1–69, every number with its script). Headline: 3d identity, Higgs limit → Gr(2,4) GLSM,
+  the mirror's Bessel limit → ladder LG with exactly the Gr(2,4) vacua, Bethe counts 6 = 6, elliptic genus = conifold-resolution
+  structure; the S²-level 2d mirror is OPEN (the bare ladder LG fails on the exact flux lattice; ~90% of the index sits in the end sectors).
+  Extra requirement for the non-abelian GPU/batched engine: `jax` (x64).
+
+# Abelian reproducibility package (26–27 Oct 2026)
 
 Requirements: Python 3, `numpy`, `scipy`, `mpmath`. Run each script from this folder: `python3 <script>`.
 Runtimes range from seconds to ~20 min (noted). Every claim below is "computed" (a script prints it) unless marked otherwise.

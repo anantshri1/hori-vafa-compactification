@@ -1,0 +1,75 @@
+===== Job started at 2026-11-30 10:55:55 =====
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Mon Nov 30 10:57:30 UTC 2026
+GPU 0: NVIDIA A10G (UUID: GPU-d5c80fe9-a22c-597e-60af-ab55025df44b)
+eps=0.3: max |JAX-CPU| / max|CPU|  exact 4.9e-15  ladderLG 7.2e-15  branch 5.7e-15  Bessel 3.6e-14  (jax batch 1.6s incl. compile)
+JAX GATE PASSED
+devices [CudaDevice(id=0)]; eps=0.4 nu*=5 n=20 box L,R,B in [-25,5] T in [-30,8]
+electric-side total T = -9.2286330447e-01+2.7101609889e+00j
+  m_T= -30 done 29791/1161849 [10s, eta 0.10 h]  exact -5.274308e-03+2.486393e-03j  ladder -3.316346e-04+2.538443e-04j  branch -4.696051e-03+1.575864e-03j  Bessel -4.700805e-03+1.578808e-03j
+  m_T= -29 done 59582/1161849 [17s, eta 0.09 h]  exact -1.599719e-02-4.707377e-03j  ladder -1.156298e-03-7.982795e-04j  branch -1.321027e-02-4.416682e-03j  Bessel -1.324415e-02-4.462856e-03j
+  m_T= -28 done 89373/1161849 [24s, eta 0.08 h]  exact -6.583765e-03-1.895561e-02j  ladder 1.711537e-03-1.530162e-03j  branch -5.648660e-03-1.256656e-02j  Bessel -5.926596e-03-1.271484e-02j
+  m_T= -27 done 119164/1161849 [32s, eta 0.08 h]  exact 2.063570e-02-1.331253e-02j  ladder 2.874674e-03+8.552824e-04j  branch 6.667821e-03-1.020470e-02j  Bessel 5.849704e-03-1.045780e-02j
+  m_T= -26 done 148955/1161849 [39s, eta 0.07 h]  exact 2.981542e-03+2.348648e-02j  ladder -5.648585e-05+2.240107e-03j  branch 3.348475e-03-9.095222e-04j  Bessel 2.083603e-03-1.945287e-03j
+  m_T= -25 done 178746/1161849 [46s, eta 0.07 h]  exact -3.614580e-02-3.135676e-03j  ladder -6.479049e-03-4.774618e-03j  branch 1.654280e-02-2.039389e-03j  Bessel 1.468202e-02-6.372782e-03j
+  m_T= -24 done 208537/1161849 [54s, eta 0.07 h]  exact -2.270114e-02-6.316269e-02j  ladder -7.699983e-03-1.159074e-03j  branch 1.064679e-02+2.440191e-02j  Bessel 1.624541e-02+1.136903e-02j
+  m_T= -23 done 238328/1161849 [61s, eta 0.07 h]  exact 4.363914e-02-4.458263e-02j  ladder -3.787477e-03-2.938843e-03j  branch -9.491513e-03+3.159199e-02j  Bessel 1.202169e-02+1.703934e-02j
+  m_T= -22 done 268119/1161849 [68s, eta 0.06 h]  exact 1.210331e-02+1.567469e-02j  ladder 2.379009e-03-1.561984e-02j  branch -5.549593e-03-3.133245e-02j  Bessel 2.519442e-02-2.075687e-02j
+  m_T= -21 done 297910/1161849 [76s, eta 0.06 h]  exact -8.187952e-02-3.587410e-03j  ladder 3.115497e-02-1.126480e-02j  branch 5.303952e-02-6.768203e-02j  Bessel 7.978707e-02-2.290287e-02j
+  m_T= -20 done 327701/1161849 [83s, eta 0.06 h]  exact -7.246247e-02-1.435583e-01j  ladder 4.159231e-02+2.079588e-02j  branch 6.347579e-02-5.060394e-02j  Bessel 8.462553e-02+7.669219e-03j
+  m_T= -19 done 357492/1161849 [90s, eta 0.06 h]  exact 5.718517e-02-1.508818e-01j  ladder 8.168778e-03+3.662429e-02j  branch 1.163720e-01-7.319859e-02j  Bessel 8.378951e-02+7.155114e-03j
+  m_T= -18 done 387283/1161849 [98s, eta 0.05 h]  exact 8.478577e-02-2.047131e-02j  ladder 9.094844e-03+2.457397e-02j  branch 1.614176e-01-1.125185e-02j  Bessel 8.467737e-02-2.406496e-03j
+  m_T= -17 done 417074/1161849 [105s, eta 0.05 h]  exact -1.038758e-01-1.924089e-02j  ladder -4.941172e-03+3.855309e-02j  branch 2.934961e-02+6.904764e-02j  Bessel 5.479111e-02+7.910069e-03j
+  m_T= -16 done 446865/1161849 [112s, eta 0.05 h]  exact -7.993616e-02-2.666704e-01j  ladder -4.471101e-03+5.160858e-03j  branch -1.631587e-02-2.045456e-01j  Bessel 5.192385e-02-1.360760e-01j
+  m_T= -15 done 476656/1161849 [120s, eta 0.05 h]  exact 2.029271e-01-3.064217e-01j  ladder 5.092213e-02+4.730639e-02j  branch 3.016536e-01-2.276871e-01j  Bessel 2.681080e-01-1.722129e-01j
+  m_T= -14 done 506447/1161849 [127s, eta 0.05 h]  exact 3.533410e-01+9.509840e-03j  ladder -1.785391e-02+1.133976e-01j  branch 4.390518e-01+6.938425e-02j  Bessel 4.440195e-01+7.950894e-02j
+  m_T= -13 done 536238/1161849 [134s, eta 0.04 h]  exact 3.328301e-02+2.219316e-01j  ladder -7.631249e-02+7.916638e-02j  branch 1.073302e-01+3.215671e-01j  Bessel 1.142377e-01+3.596862e-01j
+  m_T= -12 done 566029/1161849 [142s, eta 0.04 h]  exact -2.048788e-01-8.027942e-02j  ladder -1.141582e-01+2.766648e-02j  branch -1.205580e-01-3.758915e-02j  Bessel -1.055506e-01-1.759279e-02j
+  m_T= -11 done 595820/1161849 [149s, eta 0.04 h]  exact 1.710436e-01-3.491388e-01j  ladder -5.518780e-02-4.359712e-02j  branch 2.308465e-01-2.292625e-01j  Bessel 2.509202e-01-1.589259e-01j
+  m_T= -10 done 625611/1161849 [156s, eta 0.04 h]  exact 4.202809e-01+2.025816e-01j  ladder -2.742493e-02+2.427127e-02j  branch 4.621909e-01+2.077844e-01j  Bessel 4.302879e-01+2.479518e-01j
+  m_T=  -9 done 655402/1161849 [164s, eta 0.04 h]  exact -2.202136e-01+4.297114e-01j  ladder -8.109297e-02-1.500249e-04j  branch -1.236905e-01+4.754720e-01j  Bessel -1.167392e-01+5.160746e-01j
+  m_T=  -8 done 685193/1161849 [171s, eta 0.03 h]  exact -5.898629e-01-1.143859e-01j  ladder -1.275484e-01-4.376953e-02j  branch -4.361653e-01-9.155692e-02j  Bessel -4.870738e-01-4.715385e-02j
+  m_T=  -7 done 714984/1161849 [178s, eta 0.03 h]  exact -1.606746e-01-7.782057e-01j  ladder -1.014449e-02-3.132985e-01j  branch -5.562378e-02-5.939378e-01j  Bessel -7.195968e-02-6.293460e-01j
+  m_T=  -6 done 744775/1161849 [186s, eta 0.03 h]  exact 5.931009e-01-3.724536e-01j  ladder 4.570779e-01-4.003799e-02j  branch 6.039052e-01-3.199436e-01j  Bessel 6.583270e-01-3.092839e-01j
+  m_T=  -5 done 774566/1161849 [193s, eta 0.03 h]  exact 2.833932e-01+8.140117e-02j  ladder 1.189058e-01+3.921583e-01j  branch 3.691283e-01+1.438566e-01j  Bessel 3.852269e-01+1.927302e-01j
+  m_T=  -4 done 804357/1161849 [200s, eta 0.02 h]  exact 1.855828e-01-1.399893e-02j  ladder -8.633153e-02+1.982343e-01j  branch 2.547298e-01+6.721497e-02j  Bessel 2.778792e-01+1.004614e-01j
+  m_T=  -3 done 834148/1161849 [208s, eta 0.02 h]  exact 1.856839e-01-9.770311e-02j  ladder -1.206571e-01+2.423499e-01j  branch 2.198999e-01-6.004994e-02j  Bessel 2.325203e-01-8.605560e-03j
+  m_T=  -2 done 863939/1161849 [215s, eta 0.02 h]  exact 6.521217e-01-5.094960e-02j  ladder -2.688871e-01+1.424415e-01j  branch 7.495766e-01+1.471888e-02j  Bessel 7.856438e-01+6.328838e-02j
+  m_T=  -1 done 893730/1161849 [223s, eta 0.02 h]  exact 6.258373e-01+8.922403e-01j  ladder -2.554823e-01+1.262499e-01j  branch 6.541900e-01+8.985578e-01j  Bessel 6.702380e-01+1.009583e+00j
+  m_T=   0 done 923521/1161849 [230s, eta 0.02 h]  exact 1.541821e-02+8.735614e-01j  ladder -4.221417e-01+9.425604e-02j  branch 1.092536e-01+8.898703e-01j  Bessel 6.655005e-02+9.875897e-01j
+  m_T=   1 done 953312/1161849 [237s, eta 0.01 h]  exact -5.114286e-03+1.798696e+00j  ladder -5.906204e-01+4.289707e-01j  branch 1.247414e-01+1.779248e+00j  Bessel 9.916923e-02+1.895778e+00j
+  m_T=   2 done 983103/1161849 [245s, eta 0.01 h]  exact -1.117327e+00+1.638063e+00j  ladder -2.430204e-01+6.318931e-01j  branch -1.000750e+00+1.630211e+00j  Bessel -1.099656e+00+1.749108e+00j
+  m_T=   3 done 1012894/1161849 [252s, eta 0.01 h]  exact -1.113883e+00+2.574296e+00j  ladder -1.137813e-01+4.202883e-01j  branch -1.055437e+00+2.547024e+00j  Bessel -1.167497e+00+2.723455e+00j
+  m_T=   4 done 1042685/1161849 [259s, eta 0.01 h]  exact -8.951890e-01+2.617409e+00j  ladder -1.293144e-01+4.189060e-01j  branch -8.596951e-01+2.589872e+00j  Bessel -9.642334e-01+2.775839e+00j
+  m_T=   5 done 1072476/1161849 [267s, eta 0.01 h]  exact -8.761724e-01+2.600912e+00j  ladder -6.092604e-02+3.012985e-01j  branch -8.438008e-01+2.573985e+00j  Bessel -9.476424e-01+2.760446e+00j
+  m_T=   6 done 1102267/1161849 [274s, eta 0.00 h]  exact -8.759411e-01+2.598168e+00j  ladder -9.097174e-02+2.745169e-01j  branch -8.437306e-01+2.571403e+00j  Bessel -9.475755e-01+2.757869e+00j
+  m_T=   7 done 1132058/1161849 [281s, eta 0.00 h]  exact -8.761386e-01+2.598066e+00j  ladder -5.293336e-02+2.643939e-01j  branch -8.439252e-01+2.571315e+00j  Bessel -9.477753e-01+2.757781e+00j
+  m_T=   8 done 1161849/1161849 [289s, eta 0.00 h]  exact -8.761451e-01+2.598073e+00j  ladder -7.042702e-02+2.878618e-01j  branch -8.439312e-01+2.571323e+00j  Bessel -9.477815e-01+2.757789e+00j
+COVERAGE: exact lattice total -8.76145141e-01+2.59807327e+00j vs T -9.22863304e-01+2.71016099e+00j  rel 4.24e-02
+MODEL bare ladder   : total -7.04270203e-02+2.87861783e-01j  |model/lattice-exact - 1| = 8.924e-01
+MODEL branch        : total -8.43931222e-01+2.57132311e+00j  |model/lattice-exact - 1| = 1.527e-02
+MODEL Bessel switch : total -9.47781495e-01+2.75778861e+00j  |model/lattice-exact - 1| = 6.384e-02
+  piece B+T+: exact -7.661039e-02+1.666540e-01j (0.067) | |ex-ladder| 0.012 | |ex-branch| 0.002 | |ex-Bessel| 0.004
+  piece B-T+: exact 2.165896e-01+7.341144e-01j (0.279) | |ex-ladder| 0.306 | |ex-branch| 0.028 | |ex-Bessel| 0.045
+  piece B+T-: exact -6.401213e-01+4.213599e-01j (0.280) | |ex-ladder| 0.326 | |ex-branch| 0.027 | |ex-Bessel| 0.048
+  piece B-T-: exact -3.760031e-01+1.275945e+00j (0.485) | |ex-ladder| 0.539 | |ex-branch| 0.024 | |ex-Bessel| 0.006
+devices [CudaDevice(id=0)]; eps=0.2 nu*=16 n=64 box L,R,B in [-80,16] T in [-96,24]
+electric-side total T = 4.1942475345e-01+5.0381591268e-01j
+  m_T= -96 done 912673/110433433 [374s, eta 12.47 h]  exact 5.930683e-05-4.230801e-04j  ladder -3.462371e-06-3.392277e-06j  branch 6.514774e-05-4.036180e-04j  Bessel 6.514774e-05-4.036180e-04j
+  m_T= -95 done 1825346/110433433 [746s, eta 12.33 h]  exact 8.311093e-04-3.395718e-04j  ladder -1.240886e-05+9.798262e-06j  branch 7.940371e-04-3.008080e-04j  Bessel 7.940371e-04-3.008080e-04j
+  m_T= -94 done 2738019/110433433 [1118s, eta 12.21 h]  exact 1.332726e-03+7.951534e-04j  ladder -2.557308e-05+3.703302e-05j  branch 1.218221e-03+7.253550e-04j  Bessel 1.218221e-03+7.253550e-04j
+  m_T= -93 done 3650692/110433433 [1490s, eta 12.10 h]  exact -2.987013e-04+1.769584e-03j  ladder -1.868948e-05-1.189819e-05j  branch -2.722616e-04+1.573841e-03j  Bessel -2.722616e-04+1.573841e-03j
+  m_T= -92 done 4563365/110433433 [1862s, eta 12.00 h]  exact -1.988646e-03+3.270903e-04j  ladder 1.681704e-06+1.276166e-05j  branch -1.651813e-03+3.584110e-04j  Bessel -1.651813e-03+3.584110e-04j
+  m_T= -91 done 5476038/110433433 [2233s, eta 11.89 h]  exact 4.250494e-04-2.123196e-03j  ladder 3.261029e-05+9.096617e-06j  branch 3.256141e-04-1.650161e-03j  Bessel 3.256141e-04-1.650161e-03j
+  m_T= -90 done 6388711/110433433 [2605s, eta 11.79 h]  exact 3.218139e-03+6.976225e-04j  ladder 1.130888e-06+4.773440e-05j  branch 2.249282e-03+5.974400e-04j  Bessel 2.249282e-03+5.974400e-04j
+  m_T= -89 done 7301384/110433433 [2977s, eta 11.68 h]  exact 5.139930e-04+4.865461e-03j  ladder -2.106987e-05+2.352628e-05j  branch 5.818040e-04+3.671878e-03j  Bessel 5.818015e-04+3.671877e-03j
+  m_T= -88 done 8214057/110433433 [3349s, eta 11.58 h]  exact -2.608838e-03+3.768648e-04j  ladder -6.749403e-05-3.923897e-05j  branch -1.246807e-03+8.557488e-04j  Bessel -1.246827e-03+8.557451e-04j
+  m_T= -87 done 9126730/110433433 [3721s, eta 11.47 h]  exact 5.703367e-04-4.134661e-03j  ladder -5.539178e-05-1.169632e-04j  branch 2.605442e-04-1.872125e-03j  Bessel 2.604072e-04-1.872127e-03j
+  m_T= -86 done 10039403/110433433 [4093s, eta 11.37 h]  exact 5.360071e-03-6.599304e-04j  ladder 6.321728e-05+1.916467e-05j  branch 3.361267e-03-6.266042e-04j  Bessel 3.360483e-03-6.264324e-04j
+  m_T= -85 done 10952076/110433433 [4465s, eta 11.27 h]  exact 1.171686e-03+3.756923e-03j  ladder 8.530630e-05+1.337960e-04j  branch 1.474707e-03+9.111287e-04j  Bessel 1.471157e-03+9.131417e-04j
+  m_T= -84 done 11864749/110433433 [4837s, eta 11.16 h]  exact -6.075590e-03+1.431964e-03j  ladder -2.552553e-04-6.113164e-04j  branch -1.537904e-03+5.335549e-04j  Bessel -1.549177e-03+5.471235e-04j
+  m_T= -83 done 12777422/110433433 [5209s, eta 11.06 h]  exact -2.613645e-03-4.879460e-03j  ladder -2.552099e-04-1.144597e-03j  branch -9.563706e-04-9.791592e-04j  Bessel -9.746807e-04-9.178039e-04j
+  m_T= -82 done 13690095/110433433 [5581s, eta 10.95 h]  exact 4.782738e-03-1.671762e-03j  ladder 2.922157e-04-3.918840e-04j  branch -1.224657e-03-7.051565e-04j  Bessel -1.198572e-03-5.110232e-04j
